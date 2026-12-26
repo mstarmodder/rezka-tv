@@ -11,6 +11,7 @@ assets used:
 
 ublock origin
 https://github.com/gorhill/uBlock
+ / 
 https://addons.mozilla.org/firefox/downloads/latest/ublock-origin/latest.xpi
 
 gradle
@@ -43,12 +44,14 @@ there are 2 ways to install:
 `method 1:`
 + connect tv trough cable to your pc and get the app apk
 + execute in terminal: adb install rezkatv.apk
+
 `done`
 
 `method 2:`
 + get the app apk
 + throw the apk file to your tv
 + install the app on the tv itself
+
 `done`
 
 # building
