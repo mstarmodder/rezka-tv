@@ -11,7 +11,7 @@ note 2: i am not responsible for any damages and i respect authors of hdrezka an
 
 note 3: all ai written code was reviewed by a human being (me/forkchan)
 
-[debloat instructions](DEBLOAT_GUIDE.md)
+note 4: some tv's may need debloating to work properly with this app, recomended free ram: 450Mib, minimum free ram: 330Mib 
 
 assets used:
 
