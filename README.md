@@ -11,6 +11,8 @@ note 2: i am not responsible for any damages and i respect authors of hdrezka an
 
 note 3: all ai written code was reviewed by a human being (me/forkchan)
 
+[debloat instructions](DEBLOAT_GUIDE.md)
+
 assets used:
 
 ublock origin
