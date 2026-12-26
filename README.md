@@ -41,7 +41,7 @@ how does the app block ads?
 it uses ublock origin extension (https://github.com/gorhill/uBlock)
 
 what programming language does the app use?
-java and kotlin
+java
 
 # installing
 
