@@ -1,0 +1,19 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'tv.rezka'
+  compileSdk 36
+  defaultConfig {
+    applicationId 'tv.rezka'
+    minSdk 26
+    targetSdk 34
+    versionCode 2
+    versionName '1.0'
+    ndk { abiFilters 'armeabi-v7a' }
+  }
+  buildTypes { debug { debuggable false } }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+  // default pattern drops "_locales", which breaks uBlock
+  androidResources { ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:!CVS:!thumbs.db:!picasa.ini:!*~' }
+  packaging { jniLibs { useLegacyPackaging true } } // smaller APK
+}
+dependencies { implementation 'org.mozilla.geckoview:geckoview-armeabi-v7a:153.0.20260810162159' }
