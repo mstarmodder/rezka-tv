@@ -1,6 +1,10 @@
 # rezka-tv
 android tv hdrezka client
 
+русский ридми(README_RU.md)
+
+russian readme(README_RU.md)
+
 note: this project was build using ai, not entire project of course but it was still used for couple of aspects (like optimization and extensions)
 
 note 2: i am not responsible for any damages and i respect authors of hdrezka and authors of utilities/extensions used in the project, sole purpose of this project is to make the web site work on low end tv sticks
