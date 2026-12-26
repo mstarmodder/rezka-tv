@@ -34,7 +34,7 @@ gecko (из Firefox)
 Использует расширение ublock origin (https://github.com/gorhill/uBlock) 
 
 На каком языке программирования написано приложение?
-Java и Kotlin
+Java
 
 # установка
 Есть 2 способа установки:
