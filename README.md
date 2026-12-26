@@ -1,9 +1,9 @@
 # rezka-tv
 android tv hdrezka client
 
-русский ридми(README_RU.md)
+[русский ридми](README_RU.md)
 
-russian readme(README_RU.md)
+[russian readme](README_RU.md)
 
 note: this project was build using ai, not entire project of course but it was still used for couple of aspects (like optimization and extensions)
 
